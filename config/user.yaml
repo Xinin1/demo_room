@@ -1,0 +1,26 @@
+user_phone:
+ - "22422420201"
+ - "22422420202"
+ - "22422420203"
+ - "22422420204"
+ - "22422420205"
+ - "22422420206"
+ - "22422420207"
+ - "22422420208"
+ - "22422420209"
+ - "22422420210"
+ - "22422420211"
+ - "22422420212"
+ - "22422420213"
+ - "22422420215"
+base_url: "http://test-api.imfunup.com"
+
+header:
+  {
+   "Host": "test-api.imfunup.com",
+   "Content-Type": "application/json",
+   "User-Agent": "SansiroLive/1.2.7 (iPhone; iOS 26.3.1; Scale/3.00)",
+   "Accept-Language": "zh-Hans-CN;q=1",
+   "Accept-Encoding": "gzip",
+
+  }
